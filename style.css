@@ -563,3 +563,10 @@
         background-color: var(--color-surface);
     }
 }
+
+
+@layer components {
+    .section__title {
+        scroll-margin-block-start: calc(var(--space-l) * 2);
+    }
+}
