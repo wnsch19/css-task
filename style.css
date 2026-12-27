@@ -551,3 +551,15 @@
         scroll-behavior: smooth;
     }
 }
+
+
+@layer components {
+    .figure__video {
+        display: block;
+        inline-size: 100%;
+        block-size: auto;
+        aspect-ratio: 16 / 9;
+        border-radius: var(--radius-m);
+        background-color: var(--color-surface);
+    }
+}
